@@ -1,0 +1,18 @@
+FROM node:20-alpine
+
+ENV NODE_ENV=development
+WORKDIR /app
+
+COPY package.json package-lock.json ./
+
+RUN mkdir -p server client-public client-mod shared
+COPY server/package.json ./server/package.json
+COPY client-public/package.json ./client-public/package.json
+COPY client-mod/package.json ./client-mod/package.json
+COPY shared/package.json ./shared/package.json
+
+RUN npm ci
+
+EXPOSE 5173
+
+CMD ["npm", "-w", "client-public", "run", "dev"]

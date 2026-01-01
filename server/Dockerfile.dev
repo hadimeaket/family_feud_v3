@@ -1,0 +1,20 @@
+FROM node:20-alpine
+
+ENV NODE_ENV=development
+WORKDIR /app
+
+# Copy root manifest(s)
+COPY package.json package-lock.json ./
+
+# Create workspace dirs and copy their package.json so npm workspaces can resolve
+RUN mkdir -p server client-public client-mod shared
+COPY server/package.json ./server/package.json
+COPY client-public/package.json ./client-public/package.json
+COPY client-mod/package.json ./client-mod/package.json
+COPY shared/package.json ./shared/package.json
+
+RUN npm ci
+
+EXPOSE 3000
+
+CMD ["npm", "-w", "server", "run", "dev"]

@@ -1,0 +1,66 @@
+services:
+  server:
+    build:
+      context: .
+      dockerfile: server/Dockerfile.dev
+    working_dir: /app
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_ENV=development
+      - PORT=3000
+      - FF_PUBLIC_HOST=${FF_PUBLIC_HOST:-}
+      - FF_PUBLIC_PROXY_TARGET=http://client-public:5173
+      - FF_MOD_PROXY_TARGET=http://client-mod:5174
+      - FF_APPS_PATH_MODE=1
+    volumes:
+      - ./server:/app/server
+      - ./shared:/app/shared
+      - ./tsconfig.base.json:/app/tsconfig.base.json:ro
+
+  client-public:
+    build:
+      context: .
+      dockerfile: client-public/Dockerfile.dev
+    working_dir: /app
+    depends_on:
+      - server
+    environment:
+      - NODE_ENV=development
+      - CHOKIDAR_USEPOLLING=true
+      - VITE_BASE=/public/
+    volumes:
+      - ./client-public:/app/client-public
+      - ./shared:/app/shared
+      - ./tsconfig.base.json:/app/tsconfig.base.json:ro
+
+  client-mod:
+    build:
+      context: .
+      dockerfile: client-mod/Dockerfile.dev
+    working_dir: /app
+    depends_on:
+      - server
+    environment:
+      - NODE_ENV=development
+      - CHOKIDAR_USEPOLLING=true
+      - VITE_BASE=/mod/
+    volumes:
+      - ./client-mod:/app/client-mod
+      - ./shared:/app/shared
+      - ./tsconfig.base.json:/app/tsconfig.base.json:ro
+
+  tunnel:
+    profiles: ["tunnel"]
+    image: cloudflare/cloudflared:latest
+    depends_on:
+      - server
+    command:
+      [
+        "tunnel",
+        "--no-autoupdate",
+        "--loglevel",
+        "info",
+        "--url",
+        "http://server:3000",
+      ]

@@ -1,0 +1,24 @@
+node_modules
+.dist
+dist
+build
+coverage
+.venv
+.env
+.env.*
+.DS_Store
+.vscode
+*.log
+
+# Tunnel
+.ff-tunnel-url
+
+# Server (local persistence)
+server/data/lobbies.json
+
+# Vite
+client-public/dist
+client-mod/dist
+
+# TS
+*.tsbuildinfo

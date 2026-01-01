@@ -1,0 +1,663 @@
+{
+  "categories": [
+    "100 Brothers",
+    "100 Mothers",
+    "100 Fathers",
+    "100 Teens",
+    "100 Expats",
+    "100 Women",
+    "Funny"
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "category": "100 Brothers",
+      "text": "What distracts you the most during prayer?",
+      "answers": [
+        { "text": "Phone vibration", "points": 32 },
+        { "text": "Your own thoughts", "points": 24 },
+        { "text": "Someone coughing really loudly", "points": 16 },
+        { "text": "A child screaming", "points": 12 },
+        { "text": "Tiredness", "points": 9 },
+        { "text": "Air conditioning", "points": 7 }
+      ]
+    },
+    {
+      "id": "q2",
+      "category": "100 Brothers",
+      "text": "What's the most common excuse for missing Fajr?",
+      "answers": [
+        { "text": "Didn't hear the alarm", "points": 38 },
+        { "text": "Fell asleep too late", "points": 22 },
+        { "text": "Was sick", "points": 14 },
+        { "text": "I'll pray later at home", "points": 11 },
+        { "text": "Had to work", "points": 9 },
+        { "text": "Allah knows my intention", "points": 6 }
+      ]
+    },
+    {
+      "id": "q3",
+      "category": "100 Mothers",
+      "text": "What does a mother say when her son comes home late?",
+      "answers": [
+        { "text": "Do you know what time it is", "points": 30 },
+        { "text": "I couldn't sleep", "points": 22 },
+        { "text": "Did you eat", "points": 18 },
+        { "text": "We'll talk tomorrow", "points": 14 },
+        { "text": "Silence", "points": 10 },
+        { "text": "Put something warm on", "points": 6 }
+      ]
+    },
+    {
+      "id": "q4",
+      "category": "100 Fathers",
+      "text": "What defines a man?",
+      "answers": [
+        { "text": "Character", "points": 28 },
+        { "text": "Responsibility", "points": 22 },
+        { "text": "Respect", "points": 18 },
+        { "text": "Faith", "points": 14 },
+        { "text": "Honesty", "points": 10 },
+        { "text": "Discipline", "points": 8 }
+      ]
+    },
+    {
+      "id": "q5",
+      "category": "100 Teens",
+      "text": "What stops you from studying the most?",
+      "answers": [
+        { "text": "Phone", "points": 36 },
+        { "text": "Laziness", "points": 22 },
+        { "text": "Gaming", "points": 16 },
+        { "text": "Friends", "points": 11 },
+        { "text": "Netflix or series", "points": 9 },
+        { "text": "Tiredness", "points": 6 }
+      ]
+    },
+    {
+      "id": "q6",
+      "category": "100 Teens",
+      "text": "When do you tell yourself, 'I'll pray later'?",
+      "answers": [
+        { "text": "When I'm on my phone", "points": 30 },
+        { "text": "When I'm tired", "points": 22 },
+        { "text": "When guests are over", "points": 16 },
+        { "text": "When I'm out", "points": 14 },
+        { "text": "While gaming", "points": 10 },
+        { "text": "When I'm lazy", "points": 8 }
+      ]
+    },
+    {
+      "id": "q7",
+      "category": "100 Expats",
+      "text": "What do you miss most from back home?",
+      "answers": [
+        { "text": "Food", "points": 34 },
+        { "text": "Family", "points": 26 },
+        { "text": "Sun or weather", "points": 14 },
+        { "text": "Friends", "points": 11 },
+        { "text": "Mindset", "points": 9 },
+        { "text": "Language", "points": 6 }
+      ]
+    },
+    {
+      "id": "q8",
+      "category": "100 Expats",
+      "text": "What's always in the car?",
+      "answers": [
+        { "text": "Water bottle", "points": 26 },
+        { "text": "Charging cable", "points": 22 },
+        { "text": "Sunglasses", "points": 16 },
+        { "text": "Jacket", "points": 14 },
+        { "text": "Snack", "points": 12 },
+        { "text": "Trash", "points": 10 }
+      ]
+    },
+    {
+      "id": "q9",
+      "category": "Funny",
+      "text": "What do people always say when they're late?",
+      "answers": [
+        { "text": "Traffic was terrible", "points": 28 },
+        { "text": "I'm almost there", "points": 22 },
+        { "text": "The bus/train was delayed", "points": 18 },
+        { "text": "Couldn't find parking", "points": 14 },
+        { "text": "There was some stress", "points": 10 },
+        { "text": "I was already on my way", "points": 8 }
+      ]
+    },
+    {
+      "id": "q10",
+      "category": "100 Women",
+      "text": "What's a clear red flag in a man?",
+      "answers": [
+        { "text": "Disrespect", "points": 28 },
+        { "text": "Unreliability", "points": 22 },
+        { "text": "Arrogance", "points": 18 },
+        { "text": "No character", "points": 14 },
+        { "text": "Aggressive behavior", "points": 10 },
+        { "text": "Often lies", "points": 8 }
+      ]
+    },
+    {
+      "id": "q11",
+      "category": "Funny",
+      "text": "What do you do even though you know it's unhealthy?",
+      "answers": [
+        { "text": "Go to bed too late", "points": 24 },
+        { "text": "Eat fast food", "points": 22 },
+        { "text": "Use your phone too much", "points": 18 },
+        { "text": "Eat sweets", "points": 14 },
+        { "text": "Drink energy drinks", "points": 12 },
+        { "text": "Avoid exercise", "points": 10 }
+      ]
+    },
+    {
+      "id": "q12",
+      "category": "100 Brothers",
+      "text": "What do you do right after prayer?",
+      "answers": [
+        { "text": "Make duʿa", "points": 26 },
+        { "text": "Say tasbih", "points": 22 },
+        { "text": "Stand up and leave", "points": 18 },
+        { "text": "Shake hands", "points": 14 },
+        { "text": "Sit for a bit", "points": 12 },
+        { "text": "Check your phone", "points": 8 }
+      ]
+    },
+    {
+      "id": "q13",
+      "category": "100 Teens",
+      "text": "What do you say when you don't feel like it?",
+      "answers": [
+        { "text": "Maybe later", "points": 28 },
+        { "text": "I'm tired", "points": 22 },
+        { "text": "Can't be bothered", "points": 18 },
+        { "text": "Not today", "points": 14 },
+        { "text": "Tomorrow", "points": 10 },
+        { "text": "We'll see", "points": 8 }
+      ]
+    },
+    {
+      "id": "q14",
+      "category": "100 Expats",
+      "text": "What's particularly exhausting in Germany?",
+      "answers": [
+        { "text": "Bureaucracy", "points": 30 },
+        { "text": "Weather", "points": 22 },
+        { "text": "Getting appointments", "points": 18 },
+        { "text": "Punctuality", "points": 12 },
+        { "text": "Language", "points": 10 },
+        { "text": "Authorities", "points": 8 }
+      ]
+    },
+    {
+      "id": "q15",
+      "category": "100 Mothers",
+      "text": "What does a mother worry about the most?",
+      "answers": [
+        { "text": "Children's health", "points": 30 },
+        { "text": "Children's future", "points": 24 },
+        { "text": "Children's faith", "points": 18 },
+        { "text": "School or work", "points": 14 },
+        { "text": "Friend group", "points": 8 },
+        { "text": "Finances", "points": 6 }
+      ]
+    },
+    {
+      "id": "q16",
+      "category": "100 Fathers",
+      "text": "What does a father say when something breaks?",
+      "answers": [
+        { "text": "I told you so", "points": 28 },
+        { "text": "Everything used to be better", "points": 22 },
+        { "text": "Who did this", "points": 18 },
+        { "text": "I'll fix it", "points": 14 },
+        { "text": "That costs money", "points": 10 },
+        { "text": "Let me do it", "points": 8 }
+      ]
+    },
+    {
+      "id": "q17",
+      "category": "Funny",
+      "text": "What do you almost always forget when leaving the house?",
+      "answers": [
+        { "text": "Keys", "points": 30 },
+        { "text": "Phone", "points": 24 },
+        { "text": "Wallet", "points": 18 },
+        { "text": "Headphones", "points": 12 },
+        { "text": "Jacket", "points": 10 },
+        { "text": "Mask", "points": 6 }
+      ]
+    },
+    {
+      "id": "q18",
+      "category": "100 Brothers",
+      "text": "What's the hardest part of Ramadan?",
+      "answers": [
+        { "text": "Thirst", "points": 28 },
+        { "text": "Lack of sleep", "points": 22 },
+        { "text": "Controlling your mood", "points": 18 },
+        { "text": "Work", "points": 14 },
+        { "text": "No coffee", "points": 10 },
+        { "text": "Waiting for iftar", "points": 8 }
+      ]
+    },
+    {
+      "id": "q19",
+      "category": "100 Women",
+      "text": "What do women appreciate most in a man?",
+      "answers": [
+        { "text": "Character", "points": 28 },
+        { "text": "Respect", "points": 22 },
+        { "text": "Honesty", "points": 18 },
+        { "text": "Responsibility", "points": 14 },
+        { "text": "Reliability", "points": 10 },
+        { "text": "Calmness", "points": 8 }
+      ]
+    },
+    {
+      "id": "q20",
+      "category": "Funny",
+      "text": "What do you do to kill time?",
+      "answers": [
+        { "text": "Scroll on your phone", "points": 32 },
+        { "text": "Drink coffee", "points": 22 },
+        { "text": "Walk around", "points": 16 },
+        { "text": "Talk to others", "points": 12 },
+        { "text": "Go to the bathroom", "points": 10 },
+        { "text": "Pretend to be busy", "points": 8 }
+      ]
+    },
+    {
+      "id": "q21",
+      "category": "Funny",
+      "text": "What do you do even though you actually have no time?",
+      "answers": [
+        { "text": "Use your phone", "points": 30 },
+        { "text": "Talk to others", "points": 22 },
+        { "text": "Drink coffee", "points": 16 },
+        { "text": "Walk around", "points": 12 },
+        { "text": "Go to the bathroom", "points": 10 },
+        { "text": "Take a break", "points": 10 }
+      ]
+    },
+    {
+      "id": "q22",
+      "category": "100 Teens",
+      "text": "What's the first thing you do when you get home?",
+      "answers": [
+        { "text": "Check your phone", "points": 34 },
+        { "text": "Sit down or lie down", "points": 22 },
+        { "text": "Look for food", "points": 16 },
+        { "text": "Change clothes", "points": 12 },
+        { "text": "Go to your room", "points": 10 },
+        { "text": "Turn on the TV", "points": 6 }
+      ]
+    },
+    {
+      "id": "q23",
+      "category": "100 Expats",
+      "text": "What do you notice immediately in Germany?",
+      "answers": [
+        { "text": "Punctuality", "points": 28 },
+        { "text": "Rules", "points": 22 },
+        { "text": "Weather", "points": 18 },
+        { "text": "Directness", "points": 14 },
+        { "text": "Bureaucracy", "points": 10 },
+        { "text": "Quiet in public transport", "points": 8 }
+      ]
+    },
+    {
+      "id": "q24",
+      "category": "100 Brothers",
+      "text": "What do you do shortly before prayer?",
+      "answers": [
+        { "text": "Make wudu", "points": 34 },
+        { "text": "Find a spot", "points": 22 },
+        { "text": "Put your phone away", "points": 16 },
+        { "text": "Speak quietly", "points": 12 },
+        { "text": "Pray sunnah", "points": 10 },
+        { "text": "Wait briefly", "points": 6 }
+      ]
+    },
+    {
+      "id": "q25",
+      "category": "100 Mothers",
+      "text": "What does a mother say when guests are coming?",
+      "answers": [
+        { "text": "Clean up quickly", "points": 30 },
+        { "text": "Put something decent on", "points": 22 },
+        { "text": "Be polite", "points": 18 },
+        { "text": "Help me in the kitchen", "points": 14 },
+        { "text": "Don't mess around", "points": 10 },
+        { "text": "Go take a shower", "points": 6 }
+      ]
+    },
+    {
+      "id": "q26",
+      "category": "100 Fathers",
+      "text": "What does a father do when something needs fixing?",
+      "answers": [
+        { "text": "Fix it himself", "points": 28 },
+        { "text": "Get tools", "points": 22 },
+        { "text": "Check first", "points": 18 },
+        { "text": "Call someone", "points": 14 },
+        { "text": "Complain about it", "points": 10 },
+        { "text": "Do it later", "points": 8 }
+      ]
+    },
+    {
+      "id": "q27",
+      "category": "Funny",
+      "text": "What do you say when you don't want to do something?",
+      "answers": [
+        { "text": "Later", "points": 30 },
+        { "text": "We'll see", "points": 22 },
+        { "text": "Not today", "points": 18 },
+        { "text": "I'm tired", "points": 14 },
+        { "text": "Tomorrow", "points": 10 },
+        { "text": "I don't have time", "points": 6 }
+      ]
+    },
+    {
+      "id": "q28",
+      "category": "100 Women",
+      "text": "What annoys women the most in everyday life?",
+      "answers": [
+        { "text": "Unpunctuality", "points": 26 },
+        { "text": "Messiness", "points": 22 },
+        { "text": "Being ignored", "points": 18 },
+        { "text": "Disrespect", "points": 14 },
+        { "text": "Stress", "points": 12 },
+        { "text": "Too many obligations", "points": 8 }
+      ]
+    },
+    {
+      "id": "q29",
+      "category": "100 Teens",
+      "text": "What do you do to waste time?",
+      "answers": [
+        { "text": "Scroll on your phone", "points": 34 },
+        { "text": "Watch videos", "points": 22 },
+        { "text": "Game", "points": 16 },
+        { "text": "Chat with friends", "points": 12 },
+        { "text": "Listen to music", "points": 10 },
+        { "text": "Do nothing", "points": 6 }
+      ]
+    },
+    {
+      "id": "q30",
+      "category": "Funny",
+      "text": "What do you almost always find in a pants pocket?",
+      "answers": [
+        { "text": "Phone", "points": 36 },
+        { "text": "Keys", "points": 26 },
+        { "text": "Coins", "points": 14 },
+        { "text": "Tissue", "points": 10 },
+        { "text": "Headphones", "points": 8 },
+        { "text": "Candy", "points": 6 }
+      ]
+    },
+    {
+      "id": "q31",
+      "category": "100 Expats",
+      "text": "What is typically German?",
+      "answers": [
+        { "text": "Punctuality", "points": 32 },
+        { "text": "Following rules", "points": 22 },
+        { "text": "Complaining", "points": 16 },
+        { "text": "Insurance", "points": 12 },
+        { "text": "Forms", "points": 10 },
+        { "text": "Card payment declined", "points": 8 }
+      ]
+    },
+    {
+      "id": "q32",
+      "category": "100 Expats",
+      "text": "What do you only understand in Germany after some time?",
+      "answers": [
+        { "text": "Bureaucracy", "points": 30 },
+        { "text": "Humor", "points": 22 },
+        { "text": "Directness", "points": 18 },
+        { "text": "Appointments weeks in advance", "points": 14 },
+        { "text": "Sunday quiet", "points": 10 },
+        { "text": "Sorting trash", "points": 6 }
+      ]
+    },
+    {
+      "id": "q33",
+      "category": "Funny",
+      "text": "What do you say when you actually mean no?",
+      "answers": [
+        { "text": "We'll see", "points": 28 },
+        { "text": "I'll get back to you", "points": 22 },
+        { "text": "Maybe", "points": 18 },
+        { "text": "If I have time", "points": 14 },
+        { "text": "Later", "points": 10 },
+        { "text": "We'll see then", "points": 8 }
+      ]
+    },
+    {
+      "id": "q34",
+      "category": "100 Brothers",
+      "text": "What do you do when guests show up unexpectedly?",
+      "answers": [
+        { "text": "Quickly tidy up", "points": 30 },
+        { "text": "Offer coffee or tea", "points": 22 },
+        { "text": "Make the bed or couch presentable", "points": 16 },
+        { "text": "Order food", "points": 14 },
+        { "text": "Act like everything is normal", "points": 10 },
+        { "text": "Keep the kids busy", "points": 8 }
+      ]
+    },
+    {
+      "id": "q35",
+      "category": "100 Mothers",
+      "text": "What counts as disrespectful to a mother?",
+      "answers": [
+        { "text": "Talking back", "points": 28 },
+        { "text": "Not listening", "points": 22 },
+        { "text": "Coming home late", "points": 18 },
+        { "text": "Messiness", "points": 14 },
+        { "text": "Not greeting", "points": 10 },
+        { "text": "Being on your phone while talking", "points": 8 }
+      ]
+    },
+    {
+      "id": "q36",
+      "category": "100 Fathers",
+      "text": "What is a waste of time to a father?",
+      "answers": [
+        { "text": "Too much TV", "points": 26 },
+        { "text": "Doing nothing", "points": 22 },
+        { "text": "Sleeping too long", "points": 18 },
+        { "text": "Pointless spending", "points": 14 },
+        { "text": "Unnecessary arguments", "points": 12 },
+        { "text": "Too much leisure time", "points": 8 }
+      ]
+    },
+    {
+      "id": "q37",
+      "category": "100 Teens",
+      "text": "What annoys teens about adults?",
+      "answers": [
+        { "text": "Not being taken seriously", "points": 28 },
+        { "text": "Constant comparisons", "points": 22 },
+        { "text": "Lack of understanding", "points": 18 },
+        { "text": "Too many rules", "points": 14 },
+        { "text": "Giving lectures", "points": 10 },
+        { "text": "Overreacting", "points": 8 }
+      ]
+    },
+    {
+      "id": "q38",
+      "category": "100 Women",
+      "text": "What's especially exhausting in everyday life?",
+      "answers": [
+        { "text": "Doing multiple things at once", "points": 26 },
+        { "text": "Time management", "points": 22 },
+        { "text": "Other people's expectations", "points": 18 },
+        { "text": "Household chores", "points": 14 },
+        { "text": "Work", "points": 12 },
+        { "text": "Little downtime", "points": 8 }
+      ]
+    },
+    {
+      "id": "q39",
+      "category": "Funny",
+      "text": "What do you do out of politeness even though you don't feel like it?",
+      "answers": [
+        { "text": "Go along", "points": 28 },
+        { "text": "Listen", "points": 22 },
+        { "text": "Smile", "points": 18 },
+        { "text": "Agree", "points": 14 },
+        { "text": "Stay seated", "points": 10 },
+        { "text": "Wait", "points": 8 }
+      ]
+    },
+    {
+      "id": "q40",
+      "category": "100 Expats",
+      "text": "What do you almost always find in German households?",
+      "answers": [
+        { "text": "Binders", "points": 30 },
+        { "text": "Cleaning supplies", "points": 22 },
+        { "text": "Slippers", "points": 16 },
+        { "text": "Sorted trash", "points": 14 },
+        { "text": "Coffee machine", "points": 10 },
+        { "text": "Instruction manuals", "points": 8 }
+      ]
+    },
+    {
+      "id": "q41",
+      "category": "Funny",
+      "text": "What does an older sibling do to annoy the younger one?",
+      "answers": [
+        { "text": "Take their stuff", "points": 28 },
+        { "text": "Tattle", "points": 22 },
+        { "text": "Ignore them", "points": 18 },
+        { "text": "Copy them", "points": 14 },
+        { "text": "Be extra slow", "points": 10 },
+        { "text": "Laugh at them", "points": 8 }
+      ]
+    },
+    {
+      "id": "q42",
+      "category": "100 Teens",
+      "text": "What do you do secretly at school even though it's forbidden?",
+      "answers": [
+        { "text": "Copy homework", "points": 30 },
+        { "text": "Talk in class", "points": 22 },
+        { "text": "Eat", "points": 18 },
+        { "text": "Pass notes", "points": 14 },
+        { "text": "Look at the clock", "points": 10 },
+        { "text": "Daydream", "points": 6 }
+      ]
+    },
+    {
+      "id": "q43",
+      "category": "100 Teens",
+      "text": "What's a typical excuse for forgotten homework?",
+      "answers": [
+        { "text": "Forgot it at home", "points": 32 },
+        { "text": "Didn't understand it", "points": 22 },
+        { "text": "Didn't have time", "points": 18 },
+        { "text": "Notebook is in the locker", "points": 12 },
+        { "text": "Was sick", "points": 10 },
+        { "text": "Thought it wasn't assigned", "points": 6 }
+      ]
+    },
+    {
+      "id": "q44",
+      "category": "100 Brothers",
+      "text": "What do you do when the imam speaks longer than expected?",
+      "answers": [
+        { "text": "Listen patiently", "points": 26 },
+        { "text": "Keep sitting", "points": 22 },
+        { "text": "Let your mind wander", "points": 18 },
+        { "text": "Look at the clock", "points": 14 },
+        { "text": "Change position", "points": 12 },
+        { "text": "Clear your throat", "points": 8 }
+      ]
+    },
+    {
+      "id": "q45",
+      "category": "100 Brothers",
+      "text": "What do you only notice once you're sitting in the mosque?",
+      "answers": [
+        { "text": "How quiet it is", "points": 28 },
+        { "text": "How many people cough", "points": 22 },
+        { "text": "Different prayer styles", "points": 18 },
+        { "text": "Kids' noises", "points": 14 },
+        { "text": "The cold or warmth", "points": 10 },
+        { "text": "The carpet", "points": 8 }
+      ]
+    },
+    {
+      "id": "q46",
+      "category": "100 Mothers",
+      "text": "What does a mother say when the food isn't eaten?",
+      "answers": [
+        { "text": "I cooked especially for you", "points": 30 },
+        { "text": "Others would be happy", "points": 22 },
+        { "text": "Are you eating that or not", "points": 18 },
+        { "text": "There won't be anything later", "points": 14 },
+        { "text": "It's healthy", "points": 10 },
+        { "text": "Then stay hungry", "points": 6 }
+      ]
+    },
+    {
+      "id": "q47",
+      "category": "100 Fathers",
+      "text": "What does a father say when someone spends money unnecessarily?",
+      "answers": [
+        { "text": "You don't need that", "points": 28 },
+        { "text": "We didn't have that back then", "points": 22 },
+        { "text": "Money doesn't grow on trees", "points": 18 },
+        { "text": "Better save it", "points": 14 },
+        { "text": "Wasteful", "points": 10 },
+        { "text": "Think about the future", "points": 8 }
+      ]
+    },
+    {
+      "id": "q48",
+      "category": "100 Expats",
+      "text": "What seems rude in Germany at first but is normal?",
+      "answers": [
+        { "text": "Directness", "points": 30 },
+        { "text": "Short answers", "points": 22 },
+        { "text": "No small talk questions", "points": 18 },
+        { "text": "Independence", "points": 14 },
+        { "text": "Keeping distance", "points": 10 },
+        { "text": "Openly criticizing", "points": 6 }
+      ]
+    },
+    {
+      "id": "q49",
+      "category": "100 Women",
+      "text": "What do women notice about men right away?",
+      "answers": [
+        { "text": "Presence", "points": 28 },
+        { "text": "Respect", "points": 22 },
+        { "text": "Tone", "points": 18 },
+        { "text": "Clothing", "points": 14 },
+        { "text": "Eye contact", "points": 10 },
+        { "text": "Posture", "points": 8 }
+      ]
+    },
+    {
+      "id": "q50",
+      "category": "Funny",
+      "text": "What's a typical sentence before an argument?",
+      "answers": [
+        { "text": "I don't want to argue", "points": 32 },
+        { "text": "Honestly", "points": 22 },
+        { "text": "Listen", "points": 18 },
+        { "text": "I'm just saying", "points": 14 },
+        { "text": "No offense", "points": 10 },
+        { "text": "Hear me out for a second", "points": 6 }
+      ]
+    }
+  ]
+}

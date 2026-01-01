@@ -1,0 +1,22 @@
+{
+  "name": "family-feud_v2",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "server",
+    "client-public",
+    "client-mod",
+    "shared"
+  ],
+  "scripts": {
+    "dev": "concurrently -k -n server,public,mod -c blue,green,magenta \"npm -w server run dev\" \"npm -w client-public run dev\" \"npm -w client-mod run dev\"",
+    "dev:tunnel": "node scripts/dev-tunnel.mjs",
+    "tunnel:url": "docker compose logs --tail=200 tunnel | grep -Eo 'https://[a-z0-9-]+\\.trycloudflare\\.com' | tail -n 1",
+    "build": "npm -w shared run build && npm -w server run build && npm -w client-public run build && npm -w client-mod run build",
+    "start": "npm -w server run start",
+    "typecheck": "npm -w shared run build && npm -w server run typecheck && npm -w client-public run typecheck && npm -w client-mod run typecheck"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.0"
+  }
+}
